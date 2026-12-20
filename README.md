@@ -1,7 +1,7 @@
 ![Alt Text](https://github.com/webxos/phalanx/blob/main/assets/logo.jpeg)
 # PHALANX v3.6 – Autonomous Pentesting Framework (UNDER DEVELOPMENT)
 
-Official Social Media: x.com/phalanx_harness 
+Official Social Media: https://x.com/phalanx_harness 
 
 ![Version](https://img.shields.io/badge/version-3.6-blue)
 ![Python](https://img.shields.io/badge/python-3.10%2B-brightgreen)
